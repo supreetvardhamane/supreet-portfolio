@@ -7,6 +7,31 @@
   var y = document.getElementById("year");
   if (y) y.textContent = String(new Date().getFullYear());
 
+  /* theme switch: remember the visitor's choice */
+  var themeButton = document.querySelector(".theme-toggle");
+  var themeMeta = document.getElementById("theme-color-meta");
+  var savedTheme = "";
+  try { savedTheme = window.localStorage.getItem("portfolio-theme") || ""; } catch (e) { /* storage can be unavailable */ }
+  if (savedTheme === "dark" || savedTheme === "light") document.documentElement.setAttribute("data-theme", savedTheme);
+  else document.documentElement.setAttribute("data-theme", "light");
+  function updateThemeButton() {
+    var light = document.documentElement.getAttribute("data-theme") === "light";
+    if (themeButton) {
+      themeButton.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+      themeButton.setAttribute("title", light ? "Switch to dark theme" : "Switch to light theme");
+      var label = themeButton.querySelector(".theme-toggle-label");
+      if (label) label.textContent = light ? "Dark" : "Light";
+    }
+    if (themeMeta) themeMeta.setAttribute("content", light ? "#eee9dc" : "#060910");
+  }
+  updateThemeButton();
+  if (themeButton) themeButton.addEventListener("click", function () {
+    var light = document.documentElement.getAttribute("data-theme") !== "light";
+    document.documentElement.setAttribute("data-theme", light ? "light" : "dark");
+    try { window.localStorage.setItem("portfolio-theme", light ? "light" : "dark"); } catch (e) { /* preference still applies for this visit */ }
+    updateThemeButton();
+  });
+
   /* scrollspy: highlight the active section in BOTH the top nav and the bottom dock */
   var links = Array.prototype.slice.call(document.querySelectorAll('[data-nav] .nav-link[href^="#"]'));
   var groups = {};   // section id -> [links]
