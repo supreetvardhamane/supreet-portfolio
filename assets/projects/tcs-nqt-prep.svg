@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="TCS NQT Prep portal preview">
+  <defs>
+    <linearGradient id="nqt-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1421"/><stop offset="1" stop-color="#131d2d"/></linearGradient>
+    <radialGradient id="nqt-glow" cx="0.78" cy="0.2" r="0.65"><stop offset="0" stop-color="#facc15" stop-opacity="0.18"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#nqt-g)"/>
+  <rect width="640" height="360" fill="url(#nqt-glow)"/>
+  <g fill="#1d2940"><circle cx="28" cy="28" r="6"/><circle cx="50" cy="28" r="6"/><circle cx="72" cy="28" r="6"/></g>
+  <line x1="0" y1="52" x2="640" y2="52" stroke="#1d2940"/>
+  <text x="40" y="175" font-family="'JetBrains Mono',monospace" font-size="30" font-weight="700" fill="#d6e4f5">TCS NQT Prep</text>
+  <text x="40" y="211" font-family="'JetBrains Mono',monospace" font-size="14" fill="#facc15">// 10 mocks · 1150+ PYQs · analytics</text>
+  <text x="40" y="318" font-family="'JetBrains Mono',monospace" font-size="13" fill="#8193ad">$ open tcs-nqt-prep.dev</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="RepoLens GitHub auditor preview">
+  <defs>
+    <linearGradient id="rl-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1421"/><stop offset="1" stop-color="#131d2d"/></linearGradient>
+    <radialGradient id="rl-glow" cx="0.65" cy="0.4" r="0.6"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.18"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#rl-g)"/>
+  <rect width="640" height="360" fill="url(#rl-glow)"/>
+  <g fill="#1d2940"><circle cx="28" cy="28" r="6"/><circle cx="50" cy="28" r="6"/><circle cx="72" cy="28" r="6"/></g>
+  <line x1="0" y1="52" x2="640" y2="52" stroke="#1d2940"/>
+  <text x="40" y="175" font-family="'JetBrains Mono',monospace" font-size="34" font-weight="700" fill="#d6e4f5">RepoLens ⚡</text>
+  <text x="40" y="211" font-family="'JetBrains Mono',monospace" font-size="14" fill="#38bdf8">// github auditor · developer score</text>
+  <text x="40" y="318" font-family="'JetBrains Mono',monospace" font-size="13" fill="#8193ad">$ repolens audit supreetvardhamane</text>
+</svg>
